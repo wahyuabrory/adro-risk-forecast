@@ -1,0 +1,8 @@
+Flask>=3.0,<4.0
+pandas>=2.0,<3.0
+python-dotenv>=1.0,<2.0
+tensorflow>=2.20,<2.22
+scikit-learn>=1.5,<2.0
+joblib>=1.4,<2.0
+yfinance>=1.0,<2.0
+openpyxl>=3.1,<4.0

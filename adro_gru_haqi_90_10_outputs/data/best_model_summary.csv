@@ -1,0 +1,4 @@
+Selection,experiment_id,input_group,features,timestep,gru_units,optimizer,batch_size,epochs,gru_layers,dropout,learning_rate,loss,RMSE,MAPE,training_time_seconds
+Best Input A,A_T5_U128_RMSPROP_B64,A,ADRO_Close,5,128,RMSprop,64,100,1,0.2,0.001,mse,57.88981565176039,1.9837171286397055,19.425093518999972
+Best Input B,B_T5_U128_RMSPROP_B64,B,ADRO_Close + USDIDR_Close,5,128,RMSprop,64,100,1,0.2,0.001,mse,58.44366495011699,1.9974217280292625,19.60104318799995
+Best Overall,A_T5_U128_RMSPROP_B64,A,ADRO_Close,5,128,RMSprop,64,100,1,0.2,0.001,mse,57.88981565176039,1.9837171286397055,19.425093518999972

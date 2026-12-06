@@ -1,0 +1,25 @@
+{
+  "experiment_id": "A_T5_U128_RMSPROP_B64",
+  "split_ratio": "90:10",
+  "input_group": "A",
+  "feature_columns": [
+    "ADRO_Close"
+  ],
+  "target_column": "ADRO_Close",
+  "timestep": 5,
+  "forecast_horizon_trading_days": 1,
+  "gru_units": 128,
+  "optimizer": "RMSprop",
+  "batch_size": 64,
+  "epochs": 100,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "loss": "mse",
+  "selection_metric": "MAPE_test",
+  "test_MAPE": 1.9837171286397055,
+  "test_RMSE": 57.88981565176039,
+  "model_file": "model.keras",
+  "input_scaler_file": "input_scaler.joblib",
+  "target_scaler_file": "target_scaler.joblib",
+  "test_set_used_for_model_selection": true
+}

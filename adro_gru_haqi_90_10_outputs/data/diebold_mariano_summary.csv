@@ -1,0 +1,3 @@
+observations,horizon,hac_lags,mean_loss_A,mean_loss_B,mean_loss_diff_A_minus_B,DM_statistic_HLN,p_value_two_sided,loss,model_A,model_B,alpha,significant_at_5pct,lower_observed_loss,interpretation
+255,1,0,1.9837170087016265,1.9974217355415242,-0.013704726839897251,-0.788201503904498,0.4305788495931243,APE_percentage_MAPE_based,A_T5_U128_RMSPROP_B64,B_T5_U128_RMSPROP_B64,0.05,False,ADRO_only,Tidak terbukti berbeda signifikan
+255,1,0,3351.230530485413,3415.6618639441567,-64.43133345874406,-1.4635261286087555,0.14332346940279952,Squared_Error_RMSE_based,A_T5_U128_RMSPROP_B64,B_T5_U128_RMSPROP_B64,0.05,False,ADRO_only,Tidak terbukti berbeda signifikan
